@@ -4,6 +4,9 @@ A lightweight, responsive student register and fee collection app. It uses Supab
 
 ## 1. Create the cloud database
 
+
+PrasannaHari@22$%
+
 1. Open https://supabase.com and create a project.
 2. Choose a strong database password and a region close to your users (for example, Mumbai if available).
 3. Wait for the project to finish provisioning.
